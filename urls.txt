@@ -1,0 +1,9 @@
+# Example URLs file for web fetcher
+# Lines starting with # are comments and will be ignored
+# One URL per line
+
+https://example.com
+https://golang.org
+https://github.com
+https://stackoverflow.com
+https://www.wikipedia.org
